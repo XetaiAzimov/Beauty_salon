@@ -1,0 +1,268 @@
+<!doctype html>
+<html lang="az">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Gözəllik Salonu</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+  </head>
+  <body class="bg-gray-50 font-sans">
+    <!-- ================= Header ================= -->
+    <header class="bg-white shadow-md fixed w-full z-50">
+      <div class="max-w-6xl mx-auto flex justify-between items-center p-4">
+        <div class="text-2xl font-bold text-yellow-600">SalonLogo</div>
+        <nav class="space-x-6 hidden md:flex">
+          <a href="#hero" class="hover:text-yellow-500 transition"
+            >Ana Səhifə</a
+          >
+          <a href="#services" class="hover:text-yellow-500 transition"
+            >Xidmətlər</a
+          >
+          <a href="#gallery" class="hover:text-yellow-500 transition"
+            >Qalereya</a
+          >
+          <a href="#about" class="hover:text-yellow-500 transition"
+            >Haqqımızda</a
+          >
+          <a href="#contact" class="hover:text-yellow-500 transition">Əlaqə</a>
+        </nav>
+        <a
+          href="#booking"
+          class="bg-yellow-500 text-white px-4 py-2 rounded hover:bg-yellow-600 transition"
+          >Randevu Al</a
+        >
+      </div>
+    </header>
+
+    <!-- ================= Hero Section ================= -->
+    <section id="hero" class="relative h-screen w-full mt-50">
+      <video
+        autoplay
+        muted
+        loop
+        class="absolute top-0 left-0 w-full h-full object-cover"
+      >
+        <source src="videos/3997198-uhd_4096_2160_25fps.mp4" type="video/mp4" />
+      </video>
+      <div
+        class="absolute top-0 left-0 w-full h-full bg-black/40 flex flex-col justify-center items-center text-center text-white px-4"
+      >
+        <h1 class="text-4xl md:text-6xl font-bold mb-4">
+          Zərafətinizin Başlandığı Məkan
+        </h1>
+        <p class="text-lg md:text-2xl mb-6">
+          Professional saç, makiyaj, manikür və spa xidmətləri
+        </p>
+        <a
+          href="#services"
+          class="bg-yellow-500 px-6 py-3 rounded-lg hover:bg-yellow-600 transition duration-300"
+          >Xidmətlərimizi Kəşf Et</a
+        >
+      </div>
+    </section>
+
+    <!-- ================= Haqqımızda ================= -->
+    <section
+  id="about"
+  class="max-w-6xl mx-auto my-16 px-4 flex flex-col md:flex-row items-center gap-8"
+>
+  <img
+    src="images/pexels-valeriya-696285.jpg"
+    class="w-full md:w-1/2 rounded-lg shadow"
+    alt="Salon"
+  />
+  <div class="md:w-1/2 space-y-4">
+    <h2 class="text-3xl font-bold">Haqqımızda</h2>
+    <p class="text-gray-700">
+      Bizim salon müştərilərinə ən yüksək keyfiyyətli gözəllik xidmətləri təqdim edir. Hər detalda rahatlıq və zərifliyi hiss edəcəksiniz.  
+      Bizim məqsədimiz yalnız gözəlliyi təmin etmək deyil, eyni zamanda hər bir müştərimizə fərdi və unikal təcrübə yaşatmaqdır.  
+      Modern texnologiyalar və peşəkar heyətimizlə sizə sakit, estetik və etibarlı bir mühit təqdim edirik.
+    </p>
+    <ul class="space-y-2">
+      <li class="flex items-center">
+        <span class="text-yellow-500 mr-2">★</span> Peşəkar komanda – hər biri öz sahəsində ixtisaslaşmış mütəxəssislər
+      </li>
+      <li class="flex items-center">
+        <span class="text-yellow-500 mr-2">★</span> Müasir texnologiya – salonumuz ən son avadanlıq və məhsullarla təchiz olunub
+      </li>
+      <li class="flex items-center">
+        <span class="text-yellow-500 mr-2">★</span> Fərdi yanaşma – hər müştərimizin istəyi və ehtiyacları nəzərə alınır
+      </li>
+      <li class="flex items-center">
+        <span class="text-yellow-500 mr-2">★</span> Rahat və estetik mühit – stressdən uzaq, zərif və sakit atmosfer
+      </li>
+      <li class="flex items-center">
+        <span class="text-yellow-500 mr-2">★</span> Yüksək keyfiyyətli məhsullar – yalnız ən yaxşı və təcrübəli markalardan istifadə
+      </li>
+    </ul>
+  </div>
+</section>
+
+    <!-- ================= Xidmətlər ================= -->
+    <section id="services" class="my-16 px-4 max-w-6xl mx-auto">
+      <h2 class="text-3xl font-bold text-center mb-8">Xidmətlərimiz</h2>
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+        <div
+          class="bg-white rounded-lg shadow hover:shadow-xl transition overflow-hidden cursor-pointer"
+        >
+          <img src="images/sac kesimi.jpg" class="w-full h-64 object-cover" />
+          <div class="p-4">
+            <h3 class="font-semibold text-lg mb-2">Saç Kəsimi</h3>
+            <p class="text-gray-600 mb-2">
+              Mütəxəssislərimiz sizə ən uyğun saç kəsimini təqdim edir.
+            </p>
+            <a href="#booking" class="text-yellow-500 hover:underline"
+              >Ətraflı Bax</a
+            >
+          </div>
+        </div>
+        <div
+          class="bg-white rounded-lg shadow hover:shadow-xl transition overflow-hidden cursor-pointer"
+        >
+          <img src="images/manikur.jpeg" class="w-full h-64 object-cover" />
+          <div class="p-4">
+            <h3 class="font-semibold text-lg mb-2">Manikür & Pedikür</h3>
+            <p class="text-gray-600 mb-2">
+              Dırnaqlarınız üçün peşəkar və təmiz xidmət.
+            </p>
+            <a href="#booking" class="text-yellow-500 hover:underline"
+              >Ətraflı Bax</a
+            >
+          </div>
+        </div>
+        <div
+          class="bg-white rounded-lg shadow hover:shadow-xl transition overflow-hidden cursor-pointer"
+        >
+          <img
+            src="images/anagrsl3610_600-400.jpg"
+            class="w-full h-64 object-cover"
+          />
+          <div class="p-4">
+            <h3 class="font-semibold text-lg mb-2">Makiyaj & Spa</h3>
+            <p class="text-gray-600 mb-2">
+              Estetik və rahatlaşdırıcı xidmətlərlə özünüzü xüsusi hiss edin.
+            </p>
+            <a href="#booking" class="text-yellow-500 hover:underline"
+              >Ətraflı Bax</a
+            >
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= Booking Form ================= -->
+    <section
+      id="booking"
+      class="max-w-md mx-auto p-6 bg-white rounded-lg shadow-md mb-16"
+    >
+      <h2 class="text-2xl font-bold mb-4 text-center">Randevu Al</h2>
+      <form id="bookingForm">
+        <input
+          type="text"
+          id="name"
+          placeholder="Adınız"
+          class="w-full p-3 mb-3 border rounded"
+        />
+        <input
+          type="text"
+          id="service"
+          placeholder="Xidmət"
+          class="w-full p-3 mb-3 border rounded"
+        />
+        <input type="date" id="date" class="w-full p-3 mb-3 border rounded" />
+        <input type="time" id="time" class="w-full p-3 mb-3 border rounded" />
+        <button
+          type="submit"
+          class="w-full bg-yellow-500 text-white p-3 rounded hover:bg-yellow-600 transition"
+        >
+          Göndər
+        </button>
+      </form>
+      <p id="message" class="mt-3 text-center text-green-600 hidden">
+        Sifarişiniz uğurla göndərildi!
+      </p>
+    </section>
+
+    <!-- ================= Contact / Əlaqə ================= -->
+    <h2 class="text-2xl font-bold mb-4 text-center">Əlaqə</h2>
+    <section
+      id="contact"
+      class="max-w-2xl mx-auto p-6 bg-gray-100 rounded-lg shadow-md mb-16"
+    >
+      <div class="mt-4 flex justify-between">
+        <div class="flex flex-col items-center space-y-3">
+          <a
+            href="https://www.instagram.com"
+            target="_blank"
+            class="bg-yellow-500 text-white px-6 py-3 rounded-full hover:bg-yellow-600 transition"
+            >Instagram</a
+          >
+        </div>
+        <div class="flex flex-col items-center space-y-3">
+          <a
+            href="https://wa.me/994707414401?text=Salam!"
+            target="_blank"
+            class="bg-yellow-500 text-white px-6 py-3 rounded-full hover:bg-yellow-600 transition"
+          >
+            Vacab
+          </a>
+        </div>
+        <div class="flex flex-col items-center space-y-3">
+          <a
+            href="https://www.facebook.com"
+            target="_blank"
+            class="bg-yellow-500 text-white px-6 py-3 rounded-full hover:bg-yellow-600 transition"
+            >facebook</a
+          >
+        </div>
+      </div>
+      <div class="mt-4">
+        <iframe
+          src="https://www.google.com/maps?q=40.4093,49.8671&output=embed"
+          class="w-full h-64 rounded"
+          frameborder="0"
+        ></iframe>
+      </div>
+    </section>
+    <section
+      class="max-w-2xl mx-auto p-6 bg-gray-100 rounded-lg shadow-md mb-10"
+    >
+      <h2 class="text-2xl font-bold mb-4 text-center">Admin Panel</h2>
+      <ul id="adminList" class="space-y-2"></ul>
+    </section>
+
+    <!-- ================= Footer ================= -->
+    <footer class="bg-white py-6 shadow-inner">
+      <div class="max-w-6xl mx-auto text-center text-gray-700">
+        © 2026 Salon Adı. Bütün Hüquqlar Qorunur.
+      </div>
+    </footer>
+
+    <script>
+      const form = document.getElementById("bookingForm");
+
+      // Vacab nömrəsini burada təyin edirik
+      const phone = "994707414401"; // 070 741 44 01
+
+      form.addEventListener("submit", (e) => {
+        e.preventDefault();
+
+        const name = document.getElementById("name").value;
+        const service = document.getElementById("service").value;
+        const date = document.getElementById("date").value;
+        const time = document.getElementById("time").value;
+
+        const message = `Salam! Mənim adım ${name}. ${service} üçün randevu istəyirəm, tarix: ${date}, saat: ${time}.`;
+
+        // Vacab linki yaradılır
+        const url = `https://wa.me/${phone}?text=${encodeURIComponent(message)}`;
+
+        // Yeni pəncərədə açılır
+        window.open(url, "_blank");
+
+        // Form sıfırlanır
+        form.reset();
+      });
+    </script>
+  </body>
+</html>
